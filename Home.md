@@ -1,0 +1,290 @@
+# TG1 - CENÁRIO DE NEGÓCIO, CONCEPÇÃO DO SISTEMA E MODELO DE CASO DE USO 
+
+A Mobile Technology, é um e-commerce especializado na venda de eletrônicos como computadores, smartphones, tablets e acessórios, está enfrentando desafios significativos à medida que vivencia um crescimento acelerado nas vendas online. Esse crescimento trouxe com ela um aumento expressivo nas vendas e uma expansão do catálogo de produtos oferecidos. No entanto, os processos manuais atuais não conseguem acompanhar essa demanda crescente, resultando em uma série de problemas operacionais. A rápida expansão do catálogo de produtos levou a uma complexidade maior no gerenciamento do estoque, fazendo com que a empresa enfrente dificuldades para manter um controle preciso e atualizado dos itens em estoque, resultando em problemas frequentes. Além disso, com o aumento do volume de vendas, acompanhar as preferências dos clientes tornou-se uma tarefa difícil, prejudicando na resposta rápida às necessidades dos clientes e a solução de problemas. A falta de integração entre os sistemas e processos dos diferentes departamentos está criando problemas de informação, resultando em comunicação ineficiente, duplicação de esforços e dificuldades na coordenação de tarefas. Esses desafios não só impactam negativamente a eficiência operacional, mas também podem prejudicar a imagem da empresa perante os clientes, levando a atrasos na entrega, erros de processamento de pedidos e uma experiência geral insatisfatória para o cliente. Para superar esses desafios, a Mobile Technology precisará adotar soluções tecnológicas que automatizem e integrem seus processos operacionais, como um sistema de gerenciamento de estoque mais completo, um CRM mais eficiente e um sistema que atenda mais às demandas atuais, podendo ajudar a empresa a otimizar suas operações e continuar crescendo de maneira sustentável. 
+
+**CENÁRIO DE NEGÓCIO / CONCEPÇÃO:** 
+
+## **1. O problema ou oportunidade percebida:**
+
+A Mobile Technology, é um e-commerce especializado na venda de eletrônicos como computadores, smartphones, tablets e acessórios, e está enfrentando uma série de desafios operacionais à medida que está em um crescimento acelerado nas vendas online. Esse crescimento trouxe um aumento nas vendas e a ampliação do portfólio de produtos, mas os processos manuais atualmente utilizados não são suficientes para acompanhar essa demanda crescente. Os principais problemas incluem: 
+
+* Controle de estoque desorganizado: A expansão do catálogo de produtos e o aumento do volume de vendas criaram complexidade no gerenciamento do estoque; 
+
+* Acompanhamento inadequado dos clientes: O aumento no volume de vendas dificultou o atendimento dos clientes, prejudicando o seu atendimento e suas respostas às suas necessidades; 
+
+* Falta de integração entre setores: A ausência de integração entre os sistemas e processos dos diferentes departamentos (vendas, estoque, clientes etc.) da empresa criou problemas de informações, resultando em uma comunicação ineficiente e uma dificuldade ao analisar dados; 
+
+* Impacto na experiência do cliente: Esses problemas operacionais impactam diretamente a qualidade do serviço oferecido aos clientes, gerando atrasos na entrega, erros de processamento de pedidos e uma experiência geral insatisfatória. 
+
+
+## **2. A razão ou justificativa para esta demanda:** 
+
+A Mobile Technology precisa de soluções tecnológicas para otimizar suas operações e acompanhar o crescimento de maneira sustentável. A justificativa para a adoção dessas soluções está baseada na necessidade de: 
+
+* Automatizar e integrar processos: A empresa precisa de um sistema que gerencie o estoque de forma precisa e eficiente; 
+
+* Evitar erros operacionais: A automação ajudará a reduzir as falhas no controle de estoque, processamento de pedidos e outros processos manuais; 
+
+* Melhorar a experiência do cliente: Soluções tecnológicas permitirão uma resposta mais rápida às necessidades dos clientes, evitando atrasos e problemas com os pedidos. Também poderá contar com uma parte de atendimento ao cliente mais satisfatória; 
+
+* Facilitar o gerenciamento entre setores: A integração dos sistemas e processos de diferentes departamentos proporcionará uma comunicação mais eficiente, podendo haver uma melhor administração dos dados e tirar insights valiosos.
+
+## **3. Descrição sucinta do produto de software que será produzido:** 
+
+O produto de software será um sistema integrado que combinará com funcionalidades do sistema atual que a empresa possui gerando melhoria na gestão de estoque, gestão de relacionamento com clientes (CRM) e gestão empresarial (ERP). Esse sistema automatizará e integrará os processos operacionais da Mobile Technology, com foco nas seguintes funcionalidades:
+
+* Gestão de Estoque: Uma funcionalidade robusta para monitorar o estoque em tempo real, com atualização automática a cada venda ou reposição de produtos. 
+
+* CRM (Customer Relationship Management): Uma plataforma para gerenciar os clientes, suas preferências e interações com a empresa, permitindo um atendimento mais personalizado e eficiente. Também melhorando o setor de atendimento para uma experiência mais satisfatória 
+
+* ERP (Enterprise Resource Planning): Um sistema que integrará as operações dos diferentes departamentos (vendas, estoque, financeiro, clientes), promovendo uma comunicação mais eficiente. 
+
+* Relatórios e Análises: O sistema também oferecerá ferramentas para gerar relatórios detalhados sobre as vendas, status do estoque, desempenho financeiro e comportamento dos clientes.
+
+
+## **4. Clientes, usuários e demais envolvidos/impactados com o produto:** 
+
+* Clientes: Os consumidores da Mobile Technology, que se beneficiarão de um atendimento mais eficiente, com respostas mais rápidas, pedidos processados corretamente, entregas pontuais e diminuição de problemas persistentes. 
+
+* Usuários principais: 
+
+* Equipe de Vendas: Utilizará o sistema para acompanhar e gerenciar as vendas. 
+
+* Equipe de Estoque: Usará o módulo de gestão de estoque para garantir que as informações de inventário sejam precisas e atualizadas em tempo real. 
+
+* Equipe de Atendimento ao Cliente: A equipe poderá acessar o CRM para resolver problemas, oferecer suporte e manter os clientes informados sobre seus pedidos. 
+
+* Equipe Financeira: Usará o sistema ERP para controlar as finanças da empresa, fluxo de caixa e insights valiosos. 
+
+* Gestores da Empresa: Terão acesso a relatórios analíticos detalhados para tomar decisões estratégicas e planejar o crescimento da empresa. 
+
+* Demais Impactados: 
+
+* Fornecedores: A comunicação com fornecedores será facilitada, pois o sistema ajudará a controlar os níveis de estoque. 
+
+## **5. Principais critérios de qualidade para o produto:** 
+
+* Usabilidade: O sistema precisa ser fácil de usar, com uma interface intuitiva que permita aos usuários operá-lo sem dificuldades. 
+
+* Desempenho: O sistema deve eficiente, capaz de processar grandes volumes de dados sem muita lentidão, mesmo durante picos de vendas ou atualizações de estoque. 
+
+* Segurança: O software deve garantir a proteção das informações dos clientes e dados financeiros, com autenticação e controle de acesso adequado. 
+
+* Integração: O sistema deve integrar-se perfeitamente com outras plataformas já utilizadas pela empresa, como sistemas de pagamento online e gerenciamento de fornecedores.
+
+
+**DEFINIÇÃO DE ESCOPO:** 
+
+-A criação de um caso de negócio:_
+
+A Mobile Technology, é um e-commerce especializado na venda de eletrônicos, e está enfrentando desafios devido ao seu crescimento rápido. Com o aumento das vendas e o portfólio de produtos, os processos manuais não conseguem mais atender à demanda, causando erros no controle de estoque, dificuldades no atendimento ao cliente e falta de integração entre os departamentos. A solução proposta é a implementação de um sistema ERP integrado, que incluiria um CRM para gerenciar o relacionamento com os clientes e um sistema de gestão de estoque para garantir maior eficiência, comunicação entre os setores e uma melhor experiência para o cliente (esse sistema se adaptará com o sistema já existente na empresa, melhorando funcionalidades e ferramentas que não atendem as necessidades atuais da empresa). 
+
+_Análise dos casos de uso críticos ou mais importantes:_ 
+
+* Gerenciamento do estoque: Controlar a quantidade de produtos para evitar desabastecimento ou excesso. 
+
+* Gestão de Vendas e Atendimento ao Cliente (CRM):Personalizar o atendimento, armazenando o histórico de compras e preferências dos clientes. 
+
+* Integração entre Departamentos: Integrar as áreas para uma visão única e coordenada dos dados. 
+
+* Importância da integração: A comunicação eficiente entre setores reduzirá erros e melhorará a eficiência operacional. 
+
+_Análise dos requisitos essenciais: _
+
+**Funcionais:** 
+
+* Gestão de Estoque: Sistema que atualize o estoque automaticamente após gerar remessas, gerando alertas para reposição. 
+
+* CRM: Armazenamento de dados de clientes, histórico de compras e marketing. 
+
+* Integração Financeira: Sistema que unifique vendas, estoque e finanças transformando dados em insights para medidas estratégicas. 
+
+* Relatórios e Análises: Geração de relatórios detalhados para tomada de decisão. 
+
+**Não Funcionais:** 
+
+* Desempenho: O sistema deve ser rápido, mesmo com grandes volumes de dados. 
+
+* Usabilidade: Interface intuitiva para facilitar o uso. 
+
+* Segurança: Proteção de dados sensíveis com autenticação e criptografia, principalmente para o cliente. 
+
+* Escalabilidade: O sistema deve ser capaz de crescer conforme a empresa se expande. 
+
+_A preparação do ambiente de desenvolvimento:_
+
+A empresa pode optar por usar soluções existentes no mercado, como SAP ERP, Microsoft Dynamics 365 e etc, que já oferecem módulos integrados para CRM, gestão de estoque e finanças. Caso a escolha seja por desenvolver uma solução personalizada, será necessário escolher uma plataforma de desenvolvimento como Java, .NET ou outra linguagem. 
+
+Para garantir escalabilidade e flexibilidade, a plataforma será hospedada em nuvem, utilizaremos Google Cloud e optar por bancos de dados relacionais, como MySQL. 
+
+ _Qual a visão e o caso de negócio para o projeto?_ 
+Implementar um sistema integrado de gestão empresarial (ERP) que automatize processos
+
+ _Esse projeto é viável?_ 
+Sim, o projeto é viável. A solução proposta, um sistema ERP integrado, já é uma prática comum em empresas que experimentam crescimento rápido e precisam melhorar a eficiência operacional
+
+_Devemos construir ou comprar?_
+Construir, temos a capacidade de desenvolver o projeto.
+
+_Qual a estimativa aproximada de custo?_
+Para uma solução de ERP de médio porte, os custos podem variar de R$ 100.000 a R$ 500.000 para implementação e personalização. 
+
+_Devemos continuar ou parar?_
+Devemos continuar. O investimento em um sistema ERP é fundamental para a Mobile Technology melhorar a eficiência operacional e a experiência do cliente, o que permitirá o crescimento sustentável a longo prazo. 
+
+![](https://cdn.discordapp.com/attachments/806543387145797734/1343396451450884127/image.png?ex=67bd1ef1&is=67bbcd71&hm=6560f2dc62077b77838ea086abefbe0acce2770b7044069119f15b529a985c10&)
+![](https://cdn.discordapp.com/attachments/806543387145797734/1343396587455381524/image.png?ex=67bd1f11&is=67bbcd91&hm=d4489143ff761bd96ce94fc5b8ab80a5bcbfb12d96592b6d397022c9584c24d9&)
+
+## **6.Casos de uso de negócio**
+ 
+_FUNCIONÁRIOS DO ESTOQUE_
+
+* Gerenciar produtos → Cadastrar, excluir e editar informações de produtos; 
+
+* Monitorar e relatar estoque em tempo real → Registrar e acompanhar a entrada e saída de produtos; 
+
+* Analisar produto → monitoramento contínuo do estado dos itens, identificando produtos com baixa rotatividade, necessidade de ajustes ou possíveis variações. Com isso, é possível otimizar a gestão do estoque; 
+
+* Gerenciar estoque com fornecedores → Registar pedidos de reposição conforme regras definidas.
+
+_EQUIPE DE ATENDIMENTO AO CLIENTE_ 
+
+* Acompanhar status dos pedidos → Monitorar o andamento da compra, desde a aprovação até a entrega; 
+
+* Gerenciar consultas, reclamações e problemas → Registrar, acompanhar e resolver solicitações dos clientes, fornecendo suporte eficiente; 
+
+* Acompanhar reclamações e oferecer suporte via chat e e-mail → Plataforma integrada de atendimento ao cliente. 
+
+_EQUIPE FINANCEIRA_ 
+
+* Controle de finanças → Controle de transações, emissão de notas fiscais e integração com gateways de pagamento; 
+
+* Gerar relatórios → Gerar relatórios financeiros detalhados para análise de receitas e despesas; 
+
+* Relatar finanças → Gerar informações gerais das finanças da empresa; 
+
+* Aplicar descontos e promoções, gerenciar vendas → Planejar e aplicar cupons ou descontos específicos para clientes. Gerenciar planos de vendas e melhorar sempre as vendas. 
+
+_GESTORES DA EMPRESA_ 
+
+* Analisar relatórios → Analisar relatórios detalhados sobre vendas, finanças e estoque; 
+
+* Tomar decisões estratégicas baseadas em dados (Gerenciar planejamentos) → Definir novas campanhas de marketing, promoções e melhorias operacionais a fim de buscar ainda mais o crescimento da empresa; 
+
+* Gerenciar permissões e acessos → Definir níveis de acesso para diferentes usuários no sistema. 
+
+* Consultar vendas → Visualizar métricas de desempenho, identificar tendências e melhorar estratégias de vendas.
+
+## **7.Versão simplificada dos casos de uso**
+
+_Equipe de Estoque_ 
+
+* Gerenciar produtos → Cadastrar, excluir e editar informações de produtos; 
+
+* Monitorar estoque → Atualização automática das movimentações. 
+
+* Analisar produto → monitoramento do estoque de produtos; 
+
+* Integrar com fornecedores → Gerenciar pedidos de reposição.
+
+_Equipe de Atendimento ao Cliente_ 
+
+* Gerenciar consultas e reclamações → Atendimento eficiente e organizado. 
+
+* Oferecer suporte via chat e e-mail → Plataforma integrada de atendimento. 
+
+* Acompanhar status dos pedidos → Monitorar desde a aprovação até a entrega. 
+
+_Equipe Financeira_ 
+
+* Gerenciar pagamentos e faturamento → Controle de transações e emissão de notas fiscais. 
+
+* Controle de finanças → Controle de finanças. 
+
+* Gerar relatórios → Gerar relatórios financeiros detalhados. 
+
+* Aplicar descontos e promoções → Configurar cupons e ofertas. 
+
+* Relatar finanças → Gerar informações gerais das finanças da empresa.
+
+_Gestores da Empresa_ 
+
+* Analisar relatórios → Analisar relatórios detalhados sobre vendas, finanças e estoque. 
+
+* Tomar decisões estratégicas → Baseadas em dados e insights do sistema. 
+
+* Gerenciar permissões e acessos → Definir níveis de autorização no sistema. 
+
+* Consultar vendas → Visualizar métricas de desempenho, identificar tendências e melhorar estratégias de vendas.
+
+## **8. Caso de uso crítico/mais importante do sistema de forma completa;** 
+
+**Caso de Uso Crítico:** Gestão de Estoque em Tempo Real 
+
+_Nome do Caso de Uso_ 
+
+Gerenciar Estoque em Tempo Real
+
+_Atores_
+
+* Funcionários do Estoque 
+
+* Fornecedores 
+
+* Gestores da Empresa 
+
+_Descrição_ 
+
+O sistema permite que os funcionários do estoque registrem, monitorem e atualizem os níveis de inventário em tempo real. Sempre que um produto é vendido, devolvido ou reposto, o sistema atualiza automaticamente as quantidades e emite alertas para evitar falta de estoque ou excesso de produtos de baixa rotatividade. 
+
+_Pré-Condições_ 
+
+* O usuário deve estar autenticado no sistema com permissões adequadas. 
+
+* O catálogo de produtos deve estar previamente cadastrado no sistema.
+
+_Fluxo Principal_ 
+
+1. O funcionário do estoque acessa o sistema e seleciona a opção "Gerenciar Estoque". 
+
+1. O sistema exibe a lista de produtos cadastrados com as respectivas quantidades. 
+
+1. Ao registrar uma venda, devolução ou entrada de mercadoria, o sistema atualiza automaticamente o estoque. 
+
+1. Se o nível de um produto atingir o limite mínimo, o sistema gera um alerta automático para reposição. 
+
+1. O funcionário pode visualizar e gerar relatórios de movimentação de estoque para análise. 
+
+1. Os gestores da empresa podem acessar o sistema para consultar relatórios e tomar decisões estratégicas.
+
+_Fluxo Alternativo_ 
+
+* Se um produto estiver com estoque zerado, o sistema bloqueia novas vendas e notifica o responsável para reposição. 
+
+* Caso haja erro na atualização do estoque, o funcionário pode corrigir manualmente, com justificativa registrada. 
+
+* Se houver produtos de baixa rotatividade, o sistema sugere ações como promoções ou ajustes na estratégia de compra. 
+
+_Pós-Condições_
+
+* O estoque é atualizado automaticamente e os dados ficam disponíveis para consulta. 
+
+* Fornecedores podem ser acionados para reposição com base nas regras definidas. 
+
+* Os gestores têm acesso a relatórios estratégicos para melhorar o controle de estoque.
+
+_Regras de Negócio_ 
+
+* Todo ajuste de estoque deve ser registrado, evitando inconsistências. 
+
+* Produtos com alta demanda devem ter reposição automática programada. 
+
+* O sistema deve garantir a rastreabilidade das movimentações para auditoria.
+
+## **9. Caso de uso UML.** 
+![](https://cdn.discordapp.com/attachments/806543387145797734/1343399953350918215/image.png?ex=67bd2234&is=67bbd0b4&hm=17fb43c8dc53695401f4f9d05ec0da501e06c8129fbe8e2dbbeeae8ceae9f54d&)
+
+Link para acesso do diagrama: [Drive](https://drive.google.com/file/d/1SNbon157vFUY7hsWmB50KvPdRZWArDzv/view?usp=sharing ) 
+
+Este Link direcionará para um Drive, a visualização nele estará em uma versão antiga. É necessário abrir o Link e na parte superior central da tela ir em “Abrir com draw.io”. Assim é possível visualizar o arquivo corretamente!
+
