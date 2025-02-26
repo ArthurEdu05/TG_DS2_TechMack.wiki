@@ -237,47 +237,57 @@ O sistema permite que os funcionários do estoque registrem, monitorem e atualiz
 
 _Pré-Condições_ 
 
-* O usuário deve estar autenticado no sistema com permissões adequadas. 
+* O usuário acessa a tela de login do sistema e insere os dados.
 
-* O catálogo de produtos deve estar previamente cadastrado no sistema.
+* O sistema verifica os dados e as permissões do usuário.
+
+* O usuário recebe a confirmação de autenticação bem-sucedida e é redirecionado para a página inicial do sistema.
+
+* O sistema verifica automaticamente se o catálogo de produtos está cadastrado e atualizado.
 
 _Fluxo Principal_ 
 
-1. O funcionário do estoque acessa o sistema e seleciona a opção "Gerenciar Estoque". 
+1. O funcionário do estoque acessa o sistema e seleciona a opção "Gerenciar Estoque".
 
-1. O sistema exibe a lista de produtos cadastrados com as respectivas quantidades. 
+1. O sistema exibe a lista de produtos cadastrados com as respectivas quantidades.
 
-1. Ao registrar uma venda, devolução ou entrada de mercadoria, o sistema atualiza automaticamente o estoque. 
+1. O funcionário pesquisa por nome ou filtrar por categoria para facilitar a localização.
 
-1. Se o nível de um produto atingir o limite mínimo, o sistema gera um alerta automático para reposição. 
+1. O sistema atualiza automaticamente o estoque, exibindo um resumo da movimentação e alterações significativas.
 
-1. O funcionário pode visualizar e gerar relatórios de movimentação de estoque para análise. 
+1. O limite mínimo do sistema gera um alerta automático para reposição e sugere fornecedores cadastrados.
 
-1. Os gestores da empresa podem acessar o sistema para consultar relatórios e tomar decisões estratégicas.
+1. O funcionário visualiza e gera relatórios interativos, aplicando filtros para analisar movimentação de estoque.
+
+1. Os gestores da empresa acessam o sistema para consultar relatórios detalhados.
 
 _Fluxo Alternativo_ 
 
-* Se um produto estiver com estoque zerado, o sistema bloqueia novas vendas e notifica o responsável para reposição. 
+*1. Se um produto estiver com estoque zerado:
 
-* Caso haja erro na atualização do estoque, o funcionário pode corrigir manualmente, com justificativa registrada. 
+   O sistema bloqueia novas vendas e notifica o responsável para reposição.
+ 
+   O sistema sugere pedidos emergenciais para fornecedores confiáveis.
 
-* Se houver produtos de baixa rotatividade, o sistema sugere ações como promoções ou ajustes na estratégia de compra. 
+*2. Caso haja erro na atualização do estoque:
+
+   O funcionário pode corrigir manualmente, com justificativa registrada.
+
+   O sistema aciona um alerta para auditoria interna e verifica se há inconsistências recorrentes.
+
+*3. Se houver produtos de baixa rotatividade:
+
+   O sistema sugere ações como promoções ou ajustes na estratégia de compra.
+
+   O gestor pode marcar o produto como "em liquidação" e notificar o setor de vendas.
 
 _Pós-Condições_
 
-* O estoque é atualizado automaticamente e os dados ficam disponíveis para consulta. 
+*O estoque é atualizado automaticamente e os dados ficam disponíveis para consulta em relatórios personalizados.
 
-* Fornecedores podem ser acionados para reposição com base nas regras definidas. 
+*Fornecedores podem ser acionados automaticamente para reposição com base em regras predefinidas.
 
-* Os gestores têm acesso a relatórios estratégicos para melhorar o controle de estoque.
-
-_Regras de Negócio_ 
-
-* Todo ajuste de estoque deve ser registrado, evitando inconsistências. 
-
-* Produtos com alta demanda devem ter reposição automática programada. 
-
-* O sistema deve garantir a rastreabilidade das movimentações para auditoria.
+*Os gestores podem acessar indicadores de desempenho e relatórios para aprimorar o controle de estoque e definir estratégias de compras futuras.
 
 ## **9. Caso de uso UML.** 
 ![](https://cdn.discordapp.com/attachments/806543387145797734/1343399953350918215/image.png?ex=67bd2234&is=67bbd0b4&hm=17fb43c8dc53695401f4f9d05ec0da501e06c8129fbe8e2dbbeeae8ceae9f54d&)
