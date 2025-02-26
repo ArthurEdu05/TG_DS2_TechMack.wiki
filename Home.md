@@ -247,47 +247,47 @@ _Pré-Condições_
 
 _Fluxo Principal_ 
 
-1. O funcionário do estoque acessa o sistema e seleciona a opção "Gerenciar Estoque".
+* O funcionário do estoque acessa o sistema e seleciona a opção "Gerenciar Estoque".
 
-1. O sistema exibe a lista de produtos cadastrados com as respectivas quantidades.
+* O sistema exibe a lista de produtos cadastrados com as respectivas quantidades.
 
-1. O funcionário pesquisa por nome ou filtrar por categoria para facilitar a localização.
+* O funcionário pesquisa por nome ou filtrar por categoria para facilitar a localização.
 
-1. O sistema atualiza automaticamente o estoque, exibindo um resumo da movimentação e alterações significativas.
+* O sistema atualiza automaticamente o estoque, exibindo um resumo da movimentação e alterações significativas.
 
-1. O limite mínimo do sistema gera um alerta automático para reposição e sugere fornecedores cadastrados.
+* O limite mínimo do sistema gera um alerta automático para reposição e sugere fornecedores cadastrados.
 
-1. O funcionário visualiza e gera relatórios interativos, aplicando filtros para analisar movimentação de estoque.
+* O funcionário visualiza e gera relatórios interativos, aplicando filtros para analisar movimentação de estoque.
 
-1. Os gestores da empresa acessam o sistema para consultar relatórios detalhados.
+* Os gestores da empresa acessam o sistema para consultar relatórios detalhados.
 
 _Fluxo Alternativo_ 
 
-*1. Se um produto estiver com estoque zerado:
+1. Se um produto estiver com estoque zerado:
 
-   O sistema bloqueia novas vendas e notifica o responsável para reposição.
+* O sistema bloqueia novas vendas e notifica o responsável para reposição.
  
-   O sistema sugere pedidos emergenciais para fornecedores confiáveis.
+* O sistema sugere pedidos emergenciais para fornecedores confiáveis.
 
-*2. Caso haja erro na atualização do estoque:
+2. Caso haja erro na atualização do estoque:
 
-   O funcionário pode corrigir manualmente, com justificativa registrada.
+* O funcionário pode corrigir manualmente, com justificativa registrada.
 
-   O sistema aciona um alerta para auditoria interna e verifica se há inconsistências recorrentes.
+* O sistema aciona um alerta para auditoria interna e verifica se há inconsistências recorrentes.
 
-*3. Se houver produtos de baixa rotatividade:
+3. Se houver produtos de baixa rotatividade:
 
-   O sistema sugere ações como promoções ou ajustes na estratégia de compra.
+* O sistema sugere ações como promoções ou ajustes na estratégia de compra.
 
-   O gestor pode marcar o produto como "em liquidação" e notificar o setor de vendas.
+* O gestor pode marcar o produto como "em liquidação" e notificar o setor de vendas.
 
 _Pós-Condições_
 
-*O estoque é atualizado automaticamente e os dados ficam disponíveis para consulta em relatórios personalizados.
+* O estoque é atualizado automaticamente e os dados ficam disponíveis para consulta em relatórios personalizados.
 
-*Fornecedores podem ser acionados automaticamente para reposição com base em regras predefinidas.
+* Fornecedores podem ser acionados automaticamente para reposição com base em regras predefinidas.
 
-*Os gestores podem acessar indicadores de desempenho e relatórios para aprimorar o controle de estoque e definir estratégias de compras futuras.
+* Os gestores podem acessar indicadores de desempenho e relatórios para aprimorar o controle de estoque e definir estratégias de compras futuras.
 
 ## **9. Caso de uso UML.** 
 ![](https://cdn.discordapp.com/attachments/806543387145797734/1343399953350918215/image.png?ex=67bd2234&is=67bbd0b4&hm=17fb43c8dc53695401f4f9d05ec0da501e06c8129fbe8e2dbbeeae8ceae9f54d&)
