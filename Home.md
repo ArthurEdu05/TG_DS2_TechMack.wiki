@@ -237,11 +237,11 @@ O sistema permite que os funcionários do estoque registrem, monitorem e atualiz
 
 _Pré-Condições_ 
 
-* O usuário acessa a tela de login do sistema e insere os dados.
+* O usuário acessa a tela de login do sistema colocando os dados.
 
 * O sistema verifica os dados e as permissões do usuário.
 
-* O usuário recebe a confirmação de autenticação bem-sucedida e é redirecionado para a página inicial do sistema.
+* O usuário recebe a confirmação de autenticação bem-sucedida redirecionado para a página inicial do sistema.
 
 * O sistema verifica automaticamente se o catálogo de produtos está cadastrado e atualizado.
 
@@ -253,7 +253,7 @@ _Fluxo Principal_
 
 * O funcionário pesquisa por nome ou filtrar por categoria para facilitar a localização.
 
-* O sistema atualiza automaticamente o estoque, exibindo um resumo da movimentação e alterações significativas.
+* O sistema atualiza automaticamente o estoque, exibindo um resumo da movimentação.
 
 * O limite mínimo do sistema gera um alerta automático para reposição e sugere fornecedores cadastrados.
 
