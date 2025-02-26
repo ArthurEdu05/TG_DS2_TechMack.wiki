@@ -265,21 +265,21 @@ _Fluxo Alternativo_
 
 1. Se um produto estiver com estoque zerado:
 
-* O sistema bloqueia novas vendas e notifica o responsável para reposição.
+** O sistema bloqueia novas vendas e notifica o responsável para reposição.
  
-* O sistema sugere pedidos emergenciais para fornecedores confiáveis.
+** O sistema sugere pedidos emergenciais para fornecedores confiáveis.
 
 2. Caso haja erro na atualização do estoque:
 
-* O funcionário pode corrigir manualmente, com justificativa registrada.
+** O funcionário pode corrigir manualmente, com justificativa registrada.
 
-* O sistema aciona um alerta para auditoria interna e verifica se há inconsistências recorrentes.
+** O sistema aciona um alerta para auditoria interna e verifica se há inconsistências recorrentes.
 
 3. Se houver produtos de baixa rotatividade:
 
-* O sistema sugere ações como promoções ou ajustes na estratégia de compra.
+** O sistema sugere ações como promoções ou ajustes na estratégia de compra.
 
-* O gestor pode marcar o produto como "em liquidação" e notificar o setor de vendas.
+** O gestor pode marcar o produto como "em liquidação" e notificar o setor de vendas.
 
 _Pós-Condições_
 
