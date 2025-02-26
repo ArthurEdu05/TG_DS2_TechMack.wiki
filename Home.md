@@ -179,43 +179,41 @@ _GESTORES DA EMPRESA_
 
 _Equipe de Estoque_ 
 
-* Gerenciar produtos → Cadastrar, excluir e editar informações de produtos; 
+* Equipe edita as informações de produtos; 
 
-* Monitorar estoque → Atualização automática das movimentações. 
+* Equipe monitora as atualizações automáticas das movimentações do estoque. 
 
-* Analisar produto → monitoramento do estoque de produtos; 
+* Equipe monitora a situação e disponibilidade do estoque de produtos; 
 
-* Integrar com fornecedores → Gerenciar pedidos de reposição.
+* Equipe gerencia os pedidos de reposição, fazendo contato com fornecedores. 
 
 _Equipe de Atendimento ao Cliente_ 
 
-* Gerenciar consultas e reclamações → Atendimento eficiente e organizado. 
+* Equipe faz o atendimento ao cliente. 
 
-* Oferecer suporte via chat e e-mail → Plataforma integrada de atendimento. 
-
-* Acompanhar status dos pedidos → Monitorar desde a aprovação até a entrega. 
+* Equipe acompanha pedidos desde a aprovação de pagamento até a entrega. 
 
 _Equipe Financeira_ 
 
-* Gerenciar pagamentos e faturamento → Controle de transações e emissão de notas fiscais. 
+* Equipe gerencia pagamentos e faturamento de pedidos, controlando transações e emissão de notas fiscais. 
 
-* Controle de finanças → Controle de finanças. 
+* Equipe é responsável pelo conrtole financeiro da empresa. 
 
-* Gerar relatórios → Gerar relatórios financeiros detalhados. 
+* Equipe gera relatórios financeiros detalhados para análises e planejamentos. 
 
-* Aplicar descontos e promoções → Configurar cupons e ofertas. 
+* Equipe aplica descontos e promoções, configurando cupons e ofertas. 
 
-* Relatar finanças → Gerar informações gerais das finanças da empresa.
+* Equipe gera informações gerais das finanças da empresa. 
 
 _Gestores da Empresa_ 
 
-* Analisar relatórios → Analisar relatórios detalhados sobre vendas, finanças e estoque. 
+* Gestores analisam relatórios detalhados para tomar decisões. 
 
-* Tomar decisões estratégicas → Baseadas em dados e insights do sistema. 
+* Gestores tomam decisões baseadas em dados e insights do sistema. 
 
-* Gerenciar permissões e acessos → Definir níveis de autorização no sistema. 
+* Gestores gerenciam permissões e acessos ao sistema. Definindo níveis de autorização e comportamento. 
 
-* Consultar vendas → Visualizar métricas de desempenho, identificar tendências e melhorar estratégias de vendas.
+* Gestores visualizam métricas de desempenho, identificando tendências e melhorando estratégias de vendas. 
 
 ## **8. Caso de uso crítico/mais importante do sistema de forma completa;** 
 
