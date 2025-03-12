@@ -177,6 +177,155 @@ _GESTORES DA EMPRESA_
 
 ## **7.Versão simplificada dos casos de uso**
 
+## Cliente  
+
+### Pesquisar Produtos:  
+- Cliente - Escreve o produto que deseja pesquisar na barra de pesquisa.  
+- Sistema - Mostra, de acordo com a pesquisa, os resultados para o cliente.  
+
+### Adicionar ao Carrinho:  
+- Cliente - Seleciona o produto e clica em adicionar ao carrinho.  
+- Sistema - Adiciona o produto ao carrinho e avisa ao cliente que foi adicionado com sucesso.  
+
+### Efetuar Compra:  
+- Cliente - Entra no carrinho.  
+- Sistema - Abre e exibe os produtos no carrinho.  
+- Cliente - Clica em comprar.  
+- Sistema - Redireciona o cliente para a página de pagamento.  
+- Cliente - Preenche os dados para pagamento.  
+- Sistema - Valida e certifica a compra.  
+- Sistema - Envia informações pós-venda ao cliente (rastreio e nota fiscal).  
+
+### Retornar Dados:  
+- Sistema - Envia dados da venda para todos os setores no sistema.  
+- Sistema - Gera informações pós-venda.  
+
+---
+
+## Funcionário Estoque  
+
+### Cadastrar Produto:  
+- Funcionário - Clica em cadastrar produto.  
+- Sistema - Redireciona para a página de cadastro de produtos.  
+- Funcionário - Preenche as informações do produto e clica em Enviar.  
+- Sistema - Adiciona o produto à loja e ao estoque.  
+- Sistema - Informa ao usuário que o produto foi cadastrado com sucesso.  
+
+### Excluir Produto:  
+- Funcionário - Clica em excluir produto.  
+- Sistema - Pergunta se o usuário tem certeza de realizar a exclusão.  
+- Funcionário - Confirma.  
+- Sistema - Exclui o produto da loja.  
+- Sistema - Informa ao usuário que o produto foi excluído com sucesso.  
+
+### Editar Produto:  
+- Funcionário - Clica em editar produto.  
+- Sistema - Redireciona para a página de edição de produtos.  
+- Funcionário - Preenche as informações do produto e clica em Enviar.  
+- Sistema - Atualiza as informações do produto na loja e no estoque.  
+- Sistema - Informa ao usuário que o produto foi editado com sucesso.  
+
+### Relatar Estoque:  
+- Funcionário - Clica em relatar estoque.  
+- Sistema - Redireciona para a página de relatar o estoque.  
+- Funcionário - Preenche as informações e clica em Enviar.  
+- Sistema - Atualiza as quantidades dos produtos na loja e no estoque.  
+- Sistema - Informa ao usuário que o estoque foi atualizado com sucesso.  
+
+### Analisar Produto:  
+- Funcionário - Clica em analisar produto.  
+- Sistema - Exibe informações detalhadas do produto.  
+
+### Gerenciar Estoque:  
+- Funcionário - Clica em gerenciar estoque.  
+- Sistema - Exibe todas as informações do estoque.  
+- Funcionário - Manipula as informações do estoque, podendo solicitar mais produtos ao fornecedor.  
+
+---
+
+## Gestores  
+
+### Analisar Relatórios:  
+- Gestor - Clica em analisar relatórios.  
+- Sistema - Exibe informações gerais da loja com seus relatórios detalhados.  
+
+### Gerenciar Planejamentos:  
+- Gestor - Clica em gerenciar planejamentos.  
+- Sistema - Redireciona para a página de gerenciamento de planejamentos.  
+- Gestor - Insere informações relevantes.  
+- Sistema - Salva as informações e gera relatórios de planejamento.  
+
+### Consultar Vendas:  
+- Gestor - Clica em consultar vendas.  
+- Sistema - Redireciona o usuário para a página de consulta das vendas.  
+- Sistema - Exibe informações gerais das vendas.  
+
+---
+
+## Financeiro  
+
+### Controlar Finanças:  
+- Usuário - Clica em controlar finanças.  
+- Sistema - Redireciona para a página de controle de finanças.  
+- Usuário - Manipula as informações financeiras.  
+
+### Relatar Finanças:  
+- Usuário - Clica em relatar finanças.  
+- Sistema - Redireciona para a página de relato de finanças.  
+- Usuário - Preenche as informações e envia.  
+- Sistema - Salva as informações e gera gráficos pré-determinados.  
+
+### Gerar Relatórios:  
+- Usuário - Clica em gerar relatórios.  
+- Sistema - Redireciona para a página de geração de relatórios.  
+- Usuário - Preenche as informações e seleciona os tipos de relatórios desejados.  
+- Sistema - Processa as informações e gera os relatórios.  
+- Sistema - Exibe os relatórios ao usuário.  
+
+### Gerenciar Vendas:  
+- Usuário - Clica em gerenciar vendas.  
+- Sistema - Redireciona para a página de gerenciamento de vendas.  
+- Sistema - Fornece informações das vendas recentes.  
+
+---
+
+## Fornecedores  
+
+### Fornecer Produtos:  
+- Fornecedor - Clica em fornecer produtos.  
+- Sistema - Exibe os produtos requisitados.  
+- Fornecedor - Seleciona os produtos que deseja fornecer e envia.  
+- Sistema - Envia as informações para a loja.  
+- Fornecedor - Caso aprovado pela loja, preenche as informações do envio.  
+- Sistema - Envia as informações para a loja.  
+
+### Gerenciar Entrega:  
+- Fornecedor - Clica em gerenciar entrega.  
+- Sistema - Redireciona para a página de gerenciamento de entrega.  
+- Fornecedor - Acompanha, edita e gerencia informações da entrega para a loja.  
+
+---
+
+## Atendimento ao Cliente  
+
+### Acompanhar Pedidos:  
+- Usuário - Clica em acompanhar pedidos.  
+- Sistema - Redireciona para a página de acompanhamento de pedidos.  
+- Sistema - Exibe informações dos pedidos recentes dos clientes.  
+
+### Acompanhar Reclamações:  
+- Usuário - Clica em acompanhar reclamações.  
+- Sistema - Exibe reclamações dos clientes e suas informações.  
+
+### Gerenciar Problemas:  
+- Usuário - Clica em gerenciar problemas.  
+- Sistema - Exibe problemas em aberto.  
+- Usuário - Trata os problemas.  
+- Sistema - Fecha os problemas em aberto e envia a solução para o cliente.  
+
+---
+
+
 _Equipe de Estoque_ 
 
 * Equipe edita as informações de produtos; 
