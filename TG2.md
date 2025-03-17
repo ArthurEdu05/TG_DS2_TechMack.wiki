@@ -1,5 +1,11 @@
 # TG2 - Modelagem de negócio e prototipação Modelo de Domínio
 
+![image](https://github.com/user-attachments/assets/92d4d03f-d4a3-44c3-b0d3-20f1ed9e05c3)
+
+Link para acesso do diagrama: [Drive](https://drive.google.com/file/d/1Yo4NgCgeiyt11V7inssQOpOjKwXy5Wqn/view)
+
+Este Link direcionará para um Drive, a visualização nele estará em uma versão antiga. É necessário abrir o Link e na parte superior central da tela ir em “Abrir com draw.io”. Assim é possível visualizar o arquivo corretamente!
+
 ## 1. Padrões de Análise Utilizados
 
 O modelo segue princípios da análise orientada a objetos, definindo classes que representam conceitos do domínio:
