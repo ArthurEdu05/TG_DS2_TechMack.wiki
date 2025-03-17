@@ -53,7 +53,13 @@ A modelagem de domínio seguiu uma abordagem bem estruturada, utilizando padrõe
 ### Home
 Página principal do sistema, onde pode-se encontrar a maioria das funcionalidades e navegar.
 
+![image](https://github.com/user-attachments/assets/8de7390c-2628-4908-a732-555de5bb76e9)
+
+
 #### Funcionalidades Home:
+
+![image](https://github.com/user-attachments/assets/f711f66f-3014-4b31-b846-1d65afb80de7)
+
 
 1. Ao clicar em **“Gestão de Estoque”** você será redirecionado para a página de estoque;
 2. Ao clicar em **“CRM - Gestão de Clientes”** você será redirecionado para a página de CRM;
@@ -65,9 +71,18 @@ Página principal do sistema, onde pode-se encontrar a maioria das funcionalidad
 ### Gestão de Estoque
 Nessa página é possível realizar o controle e gerenciamento do estoque, obtendo o produto, quantidade, preço e informações adicionais.
 
+![image](https://github.com/user-attachments/assets/219829a7-796d-42fc-9d2d-62fe9390d48e)
+
+
 #### Funcionalidades Gestão de Estoque:
 
+![image](https://github.com/user-attachments/assets/1c343a4e-3771-4949-943c-d8224da1ab4f)
+
 1. Ao clicar na **seta do cabeçalho**, o usuário é redirecionado para a página **Home**;
+
+![image](https://github.com/user-attachments/assets/64b349b5-c92f-4933-ac8c-362fb3ffd9d9)
+
+
 2. Essas **elipses** correspondem a produtos, ao clicá-las você é redirecionado para a página **Produto**.
 
 ---
@@ -75,9 +90,19 @@ Nessa página é possível realizar o controle e gerenciamento do estoque, obten
 ### Produto
 Página onde é possível visualizar e editar informações de um certo produto.
 
+![image](https://github.com/user-attachments/assets/03746d2c-8762-4d4a-a98f-519bda5918b4)
+
+
 #### Funcionalidades e informações de Produto:
 
+![image](https://github.com/user-attachments/assets/94a953bc-f09b-42ea-9775-08cfe38b1b92)
+
+
 1. É possível **editar** as informações citadas acima caso necessário.
+
+![image](https://github.com/user-attachments/assets/8b45c473-17d1-41d6-b249-6e7103561f68)
+
+
 2. Ao clicar na **seta**, o usuário será redirecionado de volta para a página de **Gestão de Estoque**.
 
 ---
@@ -85,7 +110,12 @@ Página onde é possível visualizar e editar informações de um certo produto.
 ### CRM – Gestão de Clientes
 Nesta página será possível ter controle dos clientes, onde o histórico deles será importante para tirar conclusões estratégicas.
 
+![image](https://github.com/user-attachments/assets/3f7eff4a-869b-4497-934e-e9112ddbdd57)
+
+
 #### Funcionalidades de CRM:
+
+![image](https://github.com/user-attachments/assets/0acedfd8-df0b-481c-a421-f87b5da26aae)
 
 1. Na **identificação** estará a foto de cadastro do cliente (caso preenchido) e abaixo o seu nome;
 2. Nesse campo da **direita**, haverá informações cadastrais do cliente. Além disso, também estará o seu **histórico de compras** que pode ser útil para vários setores tomarem decisões comerciais;
@@ -96,7 +126,13 @@ Nesta página será possível ter controle dos clientes, onde o histórico deles
 ### Processamento de Pedidos
 Permite visualizar a condição e tratar pedidos.
 
+![image](https://github.com/user-attachments/assets/da2a5a92-9737-480c-863b-5119856903b5)
+
+
 #### Funcionalidades e informações de Processamento de Pedidos:
+
+![image](https://github.com/user-attachments/assets/88cfa8e7-37e7-4091-958b-3c8f6c9a3517)
+
 
 1. Na **elipse**, é um campo para **pesquisa e filtragem**. O usuário pode procurar por nome ou informações do cliente, filtrar pedidos pendentes, em separação ou enviados e mais detalhes que são registrados quando se processa um pedido;
 2. Aonde a **seta indica**, será os **pedidos**, com todas as informações necessárias. Pode-se **baixar informações de NFs e comprovantes** que já são sempre geradas automaticamente em uma compra.
@@ -106,7 +142,13 @@ Permite visualizar a condição e tratar pedidos.
 ### Relatórios e Análises
 É possível visualizar, editar e adicionar gráficos, relatórios e conclusões que correspondem ao desempenho da empresa nos últimos tempos. Essa página será muito importante para gestores e pessoas do financeiro, pois elas poderão tomar medidas estratégicas com esses dados.
 
+![image](https://github.com/user-attachments/assets/158b3d36-6769-487c-b061-8cfe010adf5c)
+
+
 #### Funcionalidades e informações de Relatórios e Análises:
+
+![image](https://github.com/user-attachments/assets/db689c49-b4a4-4b4d-b8c3-8d1670614fdd)
+
 
 1. **Gráficos**: é possível visualizar gráficos já criados;
 2. **Adicionar**: é possível adicionar gráficos e relatórios de vários tipos. Ao clicar nele, o usuário é redirecionado para a página de **Edição**;
@@ -117,7 +159,13 @@ Permite visualizar a condição e tratar pedidos.
 ### Edição
 Página para onde o usuário é redirecionado ao clicar em **“Adicionar”** na página **Relatórios e Análises**.
 
+![image](https://github.com/user-attachments/assets/13d5ac0b-aad2-4664-a706-2cc3008dd194)
+
+
 #### Funcionalidades e informações de Edição:
+
+![image](https://github.com/user-attachments/assets/85545691-e687-4137-8724-6d07fa43705b)
+
 
 1. **Opções de edição** com funcionalidades tipo PowerPoint;
 2. **Dashboard** onde é possível visualizar e criar seus insights.
