@@ -47,6 +47,8 @@ A modelagem de domínio seguiu uma abordagem bem estruturada, utilizando padrõe
 
 
 # Prototipação
+Acesso: 
+[Figma executável](https://www.figma.com/proto/VclWdUZGgsV4gLBwTkA24u/TG2?node-id=1-4706&p=f&t=tp0V84swQd9oNZmf-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A4706)
 
 ## Telas
 
