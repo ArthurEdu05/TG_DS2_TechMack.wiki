@@ -7,7 +7,7 @@ Este Link direcionará para um Drive, a visualização nele estará em uma vers�
 
 ## 📌 Documentação de Padrões GRASP Aplicados
 
-### 1. Creator (Criador)
+### 1. Criador
 
 Aplicamos o padrão **Creator** ao encarregar para `TelaSistema` a responsabilidade de instanciar objetos e iniciar interações com o sistema. Como a `TelaSistema` é o ponto de entrada do usuário e possui as informações necessárias para iniciar o processo, ela é logicamente responsável pela criação das requisições, como o login e o envio de dados do produto.
 
@@ -16,7 +16,7 @@ A `TelaSistema` cria a requisição de login e também os objetos que carregam o
 
 ---
 
-### 2. Controller (Controlador)
+### 2. Controlador
 
 O padrão **Controller** é utilizado ao atribuir à `TelaSistema` a responsabilidade de gerenciar as interações entre o ator (Funcionário) e o sistema. Esse componente atua como um controlador de interface, coordenando as ações sem realizar a lógica de negócios diretamente.
 
@@ -25,7 +25,7 @@ A `TelaSistema` controla o fluxo dos casos de uso **“Registrar produto no esto
 
 ---
 
-### 3. Information Expert (Especialista da Informação)
+### 3. Especialista da Informação
 
 Seguimos o princípio do **Information Expert** ao atribuir responsabilidades de verificação e atualização dos dados à entidade que possui as informações necessárias para realizá-las: o `Sistema`.
 
@@ -37,7 +37,7 @@ O `Sistema` realiza:
 
 ---
 
-### 4. High Cohesion (Alta Coesão)
+### 4. Alta Coesão
 
 Optamos por **Alta Coesão** ao manter cada classe focada em uma única responsabilidade principal, promovendo manutenibilidade e clareza no sistema.
 
@@ -49,7 +49,7 @@ Dessa forma, evitamos sobrecarga de responsabilidades em uma única classe.
 
 ---
 
-### 5. Low Coupling (Baixo Acoplamento)
+### 5. Baixo Acoplamento
 
 Adotamos o princípio de **Baixo Acoplamento** ao garantir que a `TelaSistema` não conhece a implementação interna do `Sistema`, apenas interage com ele via mensagens e dados.
 
@@ -58,7 +58,7 @@ A `TelaSistema` envia dados (ex: produto) para o `Sistema`, sem realizar diretam
 
 ---
 
-### 6. Polymorphism (Polimorfismo)
+### 6. Polimorfismo
 
 Embora o diagrama atual não detalhe diferentes tipos de usuários, planejamos o uso do **Polimorfismo** para variações futuras nos perfis de usuário (gerentes, operadores, fornecedores), com comportamentos distintos mas interfaces comuns.
 
@@ -67,7 +67,7 @@ Métodos como `registrarProduto()` ou `consultarRelatorios()` podem ser implemen
 
 ---
 
-### 7. Indirection (Indireção)
+### 7. Indireção
 
 Utilizamos o padrão **Indirection** ao fazer com que a `TelaSistema` atue como intermediária entre o `Funcionário` e o `Sistema`, desacoplando o ator do sistema principal.
 
@@ -76,7 +76,7 @@ O `Funcionário` nunca interage diretamente com o `Sistema`. Isso facilita teste
 
 ---
 
-### 8. Pure Fabrication (Fabricação Pura)
+### 8. Fabricação Pura
 
 Planejamos utilizar o padrão **Pure Fabrication** para classes auxiliares que não representam entidades do domínio, mas contribuem tecnicamente para modularidade.
 
