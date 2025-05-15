@@ -1,112 +1,121 @@
+
+
 # TG4 - Modelos de interação com aplicação de padrões GRASP
 
 ### Diagrama de Sequência
-Link para acesso do diagrama: [Drive](https://drive.google.com/file/d/1Fps1mUEU8YTcjxEG0fk2tEK6mgckcQbR/view?usp=sharing ) 
+Link para acesso do diagrama: [Drive](https://drive.google.com/file/d/16wgG8RvR6NpZODDWC7gk1q3DJB6-f3Yf/view?usp=sharing) 
 
 Este Link direcionará para um Drive, a visualização nele estará em uma versão antiga. É necessário abrir o Link e na parte superior central da tela ir em “Abrir com draw.io”. Assim é possível visualizar o arquivo corretamente!
 
-## 📌 Documentação de Padrões GRASP Aplicados
+# 📋 Sistema de Gerenciamento de Estoque com GRASP
 
-### 1. Criador
-
-Aplicamos o padrão **Creator** ao encarregar para `TelaSistema` a responsabilidade de instanciar objetos e iniciar interações com o sistema. Como a `TelaSistema` é o ponto de entrada do usuário e possui as informações necessárias para iniciar o processo, ela é logicamente responsável pela criação das requisições, como o login e o envio de dados do produto.
-
-**⚙️ Aplicação prática:**  
-A `TelaSistema` cria a requisição de login e também os objetos que carregam os dados dos produtos a serem registrados no sistema, conforme observado nas interações 2 e 5.
+## 📌 Visão Geral
+Este sistema foi projetado para permitir que funcionários de estoque realizem login, registrem produtos, atualizem o estoque em tempo real e gerem relatórios estatísticos automaticamente. A arquitetura foi construída com base nos princípios GRASP (General Responsibility Assignment Software Patterns) para garantir organização, flexibilidade, escalabilidade e manutenibilidade.
 
 ---
 
-### 2. Controlador
+## 🧩 Princípios GRASP Aplicados
 
-O padrão **Controller** é utilizado ao atribuir à `TelaSistema` a responsabilidade de gerenciar as interações entre o ator (Funcionário) e o sistema. Esse componente atua como um controlador de interface, coordenando as ações sem realizar a lógica de negócios diretamente.
+### 1. 🧱 Creator
+O padrão **Creator** foi aplicado ao atribuir à **TelaSistema** a responsabilidade de iniciar requisições e repassar informações.
 
-**⚙️ Aplicação prática:**  
-A `TelaSistema` controla o fluxo dos casos de uso **“Registrar produto no estoque”** e **“Conferência de estoque”**, repassando as informações necessárias ao sistema central para que a lógica seja processada adequadamente.
+**Motivo:** **TelaSistema** é o ponto inicial da interação com o ator **Funcionário**.
 
----
+**Exemplo no diagrama:**
 
-### 3. Especialista da Informação
-
-Seguimos o princípio do **Information Expert** ao atribuir responsabilidades de verificação e atualização dos dados à entidade que possui as informações necessárias para realizá-las: o `Sistema`.
-
-**⚙️ Aplicação prática:**  
-O `Sistema` realiza:
-- Verificação de autenticação e permissões (passo 3)
-- Atualização do estoque em tempo real (passo 7)
-- Geração de relatórios estatísticos (passos 8 e 9)
+- FazerLogin()
+- registrarProduto(produto)
 
 ---
 
-### 4. Alta Coesão
+### 2. 🎮 Controller
+O padrão **Controller** é utilizado ao delegar à **TelaSistema** o controle das interações com o sistema, atuando como intermediária entre o ator e a lógica de negócios.
 
-Optamos por **Alta Coesão** ao manter cada classe focada em uma única responsabilidade principal, promovendo manutenibilidade e clareza no sistema.
+**Função:** Coordena o fluxo de cada caso de uso.
 
-**⚙️ Aplicação prática:**  
-- `TelaSistema`: responsável apenas pela interação com o usuário.  
-- `Sistema`: centraliza a lógica de negócio.
+**Exemplo no diagrama:**
 
-Dessa forma, evitamos sobrecarga de responsabilidades em uma única classe.
-
----
-
-### 5. Baixo Acoplamento
-
-Adotamos o princípio de **Baixo Acoplamento** ao garantir que a `TelaSistema` não conhece a implementação interna do `Sistema`, apenas interage com ele via mensagens e dados.
-
-**⚙️ Aplicação prática:**  
-A `TelaSistema` envia dados (ex: produto) para o `Sistema`, sem realizar diretamente a lógica de atualização ou geração de relatórios. Isso permite mudanças internas independentes entre classes.
+- Recebe os dados de login e produtos.
+- Encaminha requisições para **Sistema**.
 
 ---
 
-### 6. Polimorfismo
+### 3. 📊 Information Expert
+O **Sistema** centraliza as decisões e lógicas, pois detém as informações necessárias para processá-las.
 
-Embora o diagrama atual não detalhe diferentes tipos de usuários, planejamos o uso do **Polimorfismo** para variações futuras nos perfis de usuário (gerentes, operadores, fornecedores), com comportamentos distintos mas interfaces comuns.
+**Exemplo no diagrama:**
 
-**⚙️ Aplicação futura:**  
-Métodos como `registrarProduto()` ou `consultarRelatorios()` podem ser implementados em subclasses específicas para cada tipo de usuário, respeitando o **Princípio de Substituição de Liskov**.
-
----
-
-### 7. Indireção
-
-Utilizamos o padrão **Indirection** ao fazer com que a `TelaSistema` atue como intermediária entre o `Funcionário` e o `Sistema`, desacoplando o ator do sistema principal.
-
-**⚙️ Aplicação prática:**  
-O `Funcionário` nunca interage diretamente com o `Sistema`. Isso facilita testes, manutenção e escalabilidade, promovendo um design mais modular.
+- verificarPermissao()
+- registrarProduto(produto)
+- gerarRelatorio()
 
 ---
 
-### 8. Fabricação Pura
+### 4. ⚙️ Alta Coesão
+Cada classe tem uma única responsabilidade, evitando sobrecarga e facilitando a manutenção.
 
-Planejamos utilizar o padrão **Pure Fabrication** para classes auxiliares que não representam entidades do domínio, mas contribuem tecnicamente para modularidade.
-
-**⚙️ Aplicação futura:**  
-- `RelatorioEstoqueServico`
-- `ValidadorLogin`
-
-Essas classes podem ser criadas exclusivamente para melhorar a organização e reutilização do código, sem pertencer diretamente ao modelo de domínio.
-
----
-
-## ✅ Conclusão
-
-Nosso sistema de controle de estoque foi projetado com base em princípios sólidos de **GRASP**, promovendo:
-
-- Coesão  
-- Baixo acoplamento  
-- Clareza nas responsabilidades  
-- Escalabilidade  
-- Facilidade de manutenção
-
-A interação clara entre ator, interface (`TelaSistema`) e sistema central (`Sistema`), conforme representada no **Diagrama de Sequência**, é resultado direto da aplicação consciente desses padrões de design.
+| **Classe** | **Responsabilidade Principal** |
+|------------|-------------------------------|
+| TelaSistema | Interface e controle de requisições |
+| Sistema | Processamento da lógica de negócio |
+| Estoque | Manipulação e armazenamento de produtos |
+| DAO | Comunicação com banco de dados |
+| AutenticacaoService | Autenticação e verificação técnica |
 
 ---
 
-### Visualização do Diagrama
+### 5. 🔗 Baixo Acoplamento
+As classes não conhecem a estrutura interna umas das outras, interagindo apenas por mensagens.
+
+- **TelaSistema** envia comandos para **Sistema** sem conhecer sua implementação.
+- **Sistema** acessa **AutenticacaoService** e **DAO** de forma desacoplada.
+
+---
+
+### 6. 🧬 Polimorfismo (Planejado)
+O sistema está preparado para suportar tipos diferentes de usuários (ex: gerentes, fornecedores) com comportamentos distintos, utilizando o mesmo contrato/interface.
+
+**Aplicação futura:**
+
+- Métodos como **registrarProduto()** e **consultarRelatorio()** poderão ser implementados em subclasses especializadas.
+
+---
+
+### 7. 🧭 Indireção
+A **TelaSistema** atua como intermediária, desacoplando o ator do sistema central.
+
+**Benefício:** Permite escalabilidade e modularidade.
+
+---
+
+### 8. 🛠 Pure Fabrication
+Usamos classes como **AutenticacaoService** e **DAO** que não representam entidades do domínio, mas são fundamentais para modularidade técnica.
+
+- **AutenticacaoService:** processa login.
+- **DAO:** acessa banco de dados.
+
+**Planejado:** **RelatorioEstoqueServico**, **ValidadorLogin**.
+
+---
+
+## 🔄 Detalhes Técnicos: Loop de Atualização com Get/Set
+Mesmo sem a presença explícita do objeto **Produto**, o sistema simula os acessos usando **get** e **set** diretamente dentro do loop de atualização de estoque.
 
 
-Colocamos uma print do diagrama aqui apenas para apresentar uma ideia de como ele se apresenta no momento, para mais detalhes vá no começo do Wiki e entre no link do Drive e siga as instruções!
+
+// Loop: enquanto houver produtos para atualizar
+
+→ getQuantidade()   // sistema lê a quantidade do produto
+
+→ setQuantidade()   // estoque recebe o valor atualizado
+
+---
+
+## 🧪 Relatórios e Persistência
+- O **Sistema** chama **coletarDados()** para preparar os dados do relatório.
+- O **DAO** executa **consultarBanco()** para buscar as informações necessárias.
+- A exibição é feita em **14. exibirRelatorio()**.
 
 
-![image](https://github.com/user-attachments/assets/4bd6ca57-38ee-4016-873c-380b1baf3746)
+
 
