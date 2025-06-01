@@ -1,4 +1,4 @@
-#  Arquitetura do Sistema – Projeto de Estoque
+#  Arquitetura do Sistema – Projeto Estoque em tempo real
 
 ## 🎯 Arquitetura Utilizada
 
