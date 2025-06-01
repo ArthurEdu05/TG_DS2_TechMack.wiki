@@ -1,5 +1,6 @@
 #  Arquitetura do Sistema para a construção de um produto de software – Projeto Estoque em tempo real
 
+## Diagrama de Componente
 Link para acesso do diagrama: [Drive](https://drive.google.com/file/d/1WspMKL5PL8Fyx0Qqf2p-E5SQVCZ8c-ig/view?usp=sharing)
 
 Este Link direcionará para um Drive, a visualização nele estará em uma versão antiga. É necessário abrir o Link e na parte superior central da tela ir em “Abrir com draw.io”. Assim é possível visualizar o arquivo corretamente!
@@ -77,5 +78,5 @@ A arquitetura em camadas foi escolhida por:
 - Permitir **reutilização** de classes de negócio
 - Facilitar a **integração futura com APIs ou bancos de dados diferentes**
 
-É uma abordagem clássica e robusta para sistemas como este, que envolvem CRUD e fluxo entre interface, lógica e persistência.
+É uma abordagem clássica e robusta para sistemas como este, que envolvem CRUD e fluxo entre interface, lógica e persistência (MVC).
 
