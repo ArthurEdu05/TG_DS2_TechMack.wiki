@@ -1,5 +1,9 @@
 #  Arquitetura do Sistema para a construção de um produto de software – Projeto Estoque em tempo real
 
+Link para acesso do diagrama: [Drive](https://drive.google.com/file/d/1WspMKL5PL8Fyx0Qqf2p-E5SQVCZ8c-ig/view?usp=sharing)
+
+Este Link direcionará para um Drive, a visualização nele estará em uma versão antiga. É necessário abrir o Link e na parte superior central da tela ir em “Abrir com draw.io”. Assim é possível visualizar o arquivo corretamente!
+
 ## 🎯 Arquitetura Utilizada
 
 Este projeto adota a **Arquitetura em Camadas (Layered Architecture)**. Essa arquitetura organiza o sistema em níveis de responsabilidade distintos, facilitando a manutenção, escalabilidade e clareza do código.
